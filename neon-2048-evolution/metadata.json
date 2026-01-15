@@ -1,0 +1,5 @@
+{
+  "name": "Neon 2048 Evolution",
+  "description": "A high-performance, aesthetically pleasing 2048 game with smooth sliding animations, merge effects, and responsive design built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
